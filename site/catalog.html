@@ -174,9 +174,9 @@
         <div>
           <code class="codeline" tabindex="0" role="region" aria-label="Command">curl -fsS "$URL" | shasum -a 256</code>
           <p>If it disagrees with the manifest, you and the catalog are not looking at the same document. Do not adopt it.</p>
-          <p>Adopt an exact version with <code>&lt;id&gt;@&lt;version&gt;</code>, or <code>&lt;id&gt;@latest</code> to take whatever is newest at the time. Versions differ, and so do their sentences.</p>
+          <p>In <code>registered</code> and <code>managed</code> use, a client resolves an exact version with <code>&lt;id&gt;@&lt;version&gt;</code>, or <code>&lt;id&gt;@latest</code> for whatever is newest at the time. A confirmation phrase never carries a selector: it binds a digest, and <code>latest</code> has none until it resolves. Versions differ, and so do their sentences.</p>
         </div>
-        <p class="source">The catalog's <a href="https://github.com/frompt-org/catalog/blob/main/INDEX.md">INDEX.md</a>.</p>
+        <p class="source">The command: <a href="https://github.com/frompt-org/frompt#try-it">README.md</a>, “Try it”; <code>-f</code> stops a failed fetch from hashing empty input. Versions: the catalog's <a href="https://github.com/frompt-org/catalog/blob/main/INDEX.md">INDEX.md</a>; <a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> V5.</p>
       </div>
     </section>
 
@@ -185,10 +185,11 @@
       <div class="with-margin">
         <div>
           <p>In the <code>registered</code> context the pilot registers a catalog once, recorded: which catalog, which signing key, which pin, when, and by whom. After that, frompts resolve by id without anyone typing a digest; the client checks every fetched document against the signed manifest.</p>
+          <p class="lapse-note" id="reg-lapsed" hidden><span class="stamp stamp-lapsed">Lapsed</span> This snapshot's manifest is past its <code>not_after</code>. A conforming client refuses an expired manifest until the publisher renews it.</p>
           <p>A catalog works the same whether or not any directory lists it. Listing is not admission, and discovery is not authorization.</p>
           <p><a href="https://github.com/frompt-org/catalog#readme">How to register this catalog</a> · <a href="https://github.com/frompt-org/protocol/blob/main/CLIENT.md">What a client does</a></p>
         </div>
-        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> AC2a. <a href="https://github.com/frompt-org/frompt/blob/main/DIRECTORY.md">DIRECTORY.md</a> D4, D5.</p>
+        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> AC2a, M6a. <a href="https://github.com/frompt-org/frompt/blob/main/DIRECTORY.md">DIRECTORY.md</a> D4, D5.</p>
       </div>
     </section>
   </div>

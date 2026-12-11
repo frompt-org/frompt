@@ -206,6 +206,8 @@ section + section { margin-top: var(--space-6); }
 #r-not-after, .not-after { white-space: nowrap; }
 .readout .stamp { font-size: 0.75rem; padding: 0.05em 0.6em; margin-left: 0.4em; }
 .notice + section { margin-top: var(--space-6); }
+.lapse-note { padding: var(--space-2) var(--space-3); border-left: 3px solid var(--stamp); background: var(--paper-shade); }
+.lapse-note .stamp { margin-right: 0.5em; }
 
 /* ---------- the adoption line: a form with four blanks ---------- */
 
@@ -322,7 +324,12 @@ section + section { margin-top: var(--space-6); }
   filter: url(#ink);
 }
 .stamp-adopted { border: 3px double currentColor; }
-.stamp, .stamp small { white-space: nowrap; }
+.stamp { max-width: 100%; }
+.next .stamp small { white-space: nowrap; }
+.template code, :where(p, li) > code { overflow-wrap: anywhere; }
+/* a rotated stamp's corner must not widen the page */
+.sheet { overflow-x: clip; }
+.chooser select { max-width: 100%; min-width: 0; }
 .narrow-only { display: none; }
 .stamp-refused { background: var(--stamp); color: var(--paper); border: 2px solid var(--stamp); }
 .stamp-refused small { color: var(--paper); }

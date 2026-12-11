@@ -27,7 +27,7 @@ there. Copy the folder as it is to any static host. Nothing is deployed yet.
 
 These come from the protocol and from `DIRECTORY.md`, and every change must keep them:
 
-- **No consent sentence appears anywhere on the site** (DIRECTORY.md D2; FPA §C3, §PV1). The
+- **No consent sentence appears anywhere on the site** (DIRECTORY.md D2; FPA C2, §14, PV1). The
   adoption line is shown by its parts; the sentence is reached only by reading the document.
 - **No frompt body is offered as text to paste.** What a pilot types is the adoption line.
 - **Nothing is ranked or badged** (D3). The catalog is ordered by name.

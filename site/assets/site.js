@@ -12,6 +12,7 @@
   }
   if ($('r-lapsed') && Date.parse(data.not_after) < Date.now()) {
     $('r-lapsed').innerHTML = ' <span class="stamp stamp-lapsed">Lapsed</span> <span class="visually-hidden">: this snapshot\'s not_after date has passed.</span>';
+    if ($('reg-lapsed')) $('reg-lapsed').hidden = false;
   }
 
   var pick = $('pick');
@@ -57,7 +58,7 @@
     $('seal-t').textContent = 'Seal bearing the digest of ' + p.id + ', ' + p.digest;
     $('read').href = p.read;
     var stamp = $('f-adopted');
-    stamp.innerHTML = 'Adopted <small></small>';
+    stamp.innerHTML = 'Adopted: <small></small>';
     stamp.querySelector('small').textContent = p.id + ' v' + p.version;
     $('i-about').textContent = p.about;
     chips($('i-allow'), p.allow);
