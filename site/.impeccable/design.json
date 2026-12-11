@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T23:21:58.853Z",
+  "title": "Design System: frompt",
+  "extensions": {
+    "colorMeta": {
+      "blueback": {
+        "role": "primary",
+        "displayName": "Blue-Back Cover",
+        "canonical": "oklch(0.47 0.105 252)",
+        "hex": "#295d94",
+        "purpose": "Page ground under the sheet; browser theme colour.",
+        "tonalRamp": [
+          "oklch(0.15 0.047 252)",
+          "oklch(0.25 0.073 252)",
+          "oklch(0.35 0.095 252)",
+          "oklch(0.45 0.105 252)",
+          "oklch(0.6 0.105 252)",
+          "oklch(0.75 0.073 252)",
+          "oklch(0.88 0.042 252)",
+          "oklch(0.95 0.021 252)"
+        ]
+      },
+      "blueback-ink": {
+        "role": "primary",
+        "displayName": "Cover Ink",
+        "canonical": "oklch(0.97 0.012 240)",
+        "hex": "#eef6fd",
+        "purpose": "Text, links and focus rings on cover stock; knot numerals.",
+        "tonalRamp": [
+          "oklch(0.15 0.005 240)",
+          "oklch(0.25 0.008 240)",
+          "oklch(0.35 0.011 240)",
+          "oklch(0.45 0.012 240)",
+          "oklch(0.6 0.012 240)",
+          "oklch(0.75 0.008 240)",
+          "oklch(0.88 0.005 240)",
+          "oklch(0.95 0.002 240)"
+        ]
+      },
+      "blueback-soft": {
+        "role": "primary",
+        "displayName": "Cover Rule",
+        "canonical": "oklch(0.88 0.035 245)",
+        "hex": "#c5dbee",
+        "purpose": "Hover underline on docket links.",
+        "tonalRamp": [
+          "oklch(0.15 0.016 245)",
+          "oklch(0.25 0.025 245)",
+          "oklch(0.35 0.032 245)",
+          "oklch(0.45 0.035 245)",
+          "oklch(0.6 0.035 245)",
+          "oklch(0.75 0.025 245)",
+          "oklch(0.88 0.014 245)",
+          "oklch(0.95 0.007 245)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Security Paper",
+        "canonical": "oklch(0.968 0.013 165)",
+        "hex": "#edf7f2",
+        "purpose": "The sheet, stickers, chips, the select field.",
+        "tonalRamp": [
+          "oklch(0.15 0.006 165)",
+          "oklch(0.25 0.009 165)",
+          "oklch(0.35 0.012 165)",
+          "oklch(0.45 0.013 165)",
+          "oklch(0.6 0.013 165)",
+          "oklch(0.75 0.009 165)",
+          "oklch(0.88 0.005 165)",
+          "oklch(0.95 0.003 165)"
+        ]
+      },
+      "paper-shade": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "oklch(0.935 0.018 165)",
+        "hex": "#dfeee6",
+        "purpose": "Transcripts, code lines, select hover.",
+        "tonalRamp": [
+          "oklch(0.15 0.008 165)",
+          "oklch(0.25 0.013 165)",
+          "oklch(0.35 0.016 165)",
+          "oklch(0.45 0.018 165)",
+          "oklch(0.6 0.018 165)",
+          "oklch(0.75 0.013 165)",
+          "oklch(0.88 0.007 165)",
+          "oklch(0.95 0.004 165)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Form Rule",
+        "canonical": "oklch(0.80 0.025 175)",
+        "hex": "#aec3bd",
+        "purpose": "Hairlines between clauses and rows; transcript borders; source-note rule.",
+        "tonalRamp": [
+          "oklch(0.15 0.011 175)",
+          "oklch(0.25 0.017 175)",
+          "oklch(0.35 0.023 175)",
+          "oklch(0.45 0.025 175)",
+          "oklch(0.6 0.025 175)",
+          "oklch(0.75 0.017 175)",
+          "oklch(0.88 0.01 175)",
+          "oklch(0.95 0.005 175)"
+        ]
+      },
+      "guilloche": {
+        "role": "neutral",
+        "displayName": "Guilloche Green",
+        "canonical": "oklch(0.62 0.06 168)",
+        "hex": "#62927f",
+        "purpose": "Printed guilloche plates only, at reduced opacity.",
+        "tonalRamp": [
+          "oklch(0.15 0.027 168)",
+          "oklch(0.25 0.042 168)",
+          "oklch(0.35 0.054 168)",
+          "oklch(0.45 0.06 168)",
+          "oklch(0.6 0.06 168)",
+          "oklch(0.75 0.042 168)",
+          "oklch(0.88 0.024 168)",
+          "oklch(0.95 0.012 168)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.25 0.035 258)",
+        "hex": "#172232",
+        "purpose": "Body text and 1.5px form lines.",
+        "tonalRamp": [
+          "oklch(0.15 0.016 258)",
+          "oklch(0.25 0.025 258)",
+          "oklch(0.35 0.032 258)",
+          "oklch(0.45 0.035 258)",
+          "oklch(0.6 0.035 258)",
+          "oklch(0.75 0.025 258)",
+          "oklch(0.88 0.014 258)",
+          "oklch(0.95 0.007 258)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(0.40 0.03 255)",
+        "hex": "#3d4958",
+        "purpose": "Captions, notes, sources, joiners, readouts.",
+        "tonalRamp": [
+          "oklch(0.15 0.013 255)",
+          "oklch(0.25 0.021 255)",
+          "oklch(0.35 0.027 255)",
+          "oklch(0.45 0.03 255)",
+          "oklch(0.6 0.03 255)",
+          "oklch(0.75 0.021 255)",
+          "oklch(0.88 0.012 255)",
+          "oklch(0.95 0.006 255)"
+        ]
+      },
+      "typed": {
+        "role": "neutral",
+        "displayName": "Typewriter Ink",
+        "canonical": "oklch(0.27 0.06 262)",
+        "hex": "#162644",
+        "purpose": "Every typed value: code, digests, ids, URLs, filled blanks.",
+        "tonalRamp": [
+          "oklch(0.15 0.027 262)",
+          "oklch(0.25 0.042 262)",
+          "oklch(0.35 0.054 262)",
+          "oklch(0.45 0.06 262)",
+          "oklch(0.6 0.06 262)",
+          "oklch(0.75 0.042 262)",
+          "oklch(0.88 0.024 262)",
+          "oklch(0.95 0.012 262)"
+        ]
+      },
+      "tape": {
+        "role": "secondary",
+        "displayName": "Tape Red",
+        "canonical": "oklch(0.53 0.185 27)",
+        "hex": "#c02c29",
+        "purpose": "The red tape, the primary action, the focus ring on paper.",
+        "tonalRamp": [
+          "oklch(0.15 0.083 27)",
+          "oklch(0.25 0.13 27)",
+          "oklch(0.35 0.167 27)",
+          "oklch(0.45 0.185 27)",
+          "oklch(0.6 0.185 27)",
+          "oklch(0.75 0.13 27)",
+          "oklch(0.88 0.074 27)",
+          "oklch(0.95 0.037 27)"
+        ]
+      },
+      "tape-deep": {
+        "role": "secondary",
+        "displayName": "Tape Shadow Red",
+        "canonical": "oklch(0.43 0.16 25)",
+        "hex": "#94151d",
+        "purpose": "Tape edges and tie, knots, primary-action hover.",
+        "tonalRamp": [
+          "oklch(0.15 0.072 25)",
+          "oklch(0.25 0.112 25)",
+          "oklch(0.35 0.144 25)",
+          "oklch(0.45 0.16 25)",
+          "oklch(0.6 0.16 25)",
+          "oklch(0.75 0.112 25)",
+          "oklch(0.88 0.064 25)",
+          "oklch(0.95 0.032 25)"
+        ]
+      },
+      "seal": {
+        "role": "secondary",
+        "displayName": "Wafer Seal",
+        "canonical": "oklch(0.46 0.17 24)",
+        "hex": "#a21924",
+        "purpose": "The seal only.",
+        "tonalRamp": [
+          "oklch(0.15 0.077 24)",
+          "oklch(0.25 0.119 24)",
+          "oklch(0.35 0.153 24)",
+          "oklch(0.45 0.17 24)",
+          "oklch(0.6 0.17 24)",
+          "oklch(0.75 0.119 24)",
+          "oklch(0.88 0.068 24)",
+          "oklch(0.95 0.034 24)"
+        ]
+      },
+      "seal-ink": {
+        "role": "secondary",
+        "displayName": "Seal Ink",
+        "canonical": "oklch(0.97 0.02 30)",
+        "hex": "#fff1ed",
+        "purpose": "Lettering on the seal.",
+        "tonalRamp": [
+          "oklch(0.15 0.009 30)",
+          "oklch(0.25 0.014 30)",
+          "oklch(0.35 0.018 30)",
+          "oklch(0.45 0.02 30)",
+          "oklch(0.6 0.02 30)",
+          "oklch(0.75 0.014 30)",
+          "oklch(0.88 0.008 30)",
+          "oklch(0.95 0.004 30)"
+        ]
+      },
+      "on-tape": {
+        "role": "secondary",
+        "displayName": "On Tape",
+        "canonical": "oklch(0.99 0.005 30)",
+        "hex": "#fffbfa",
+        "purpose": "Text on a tape-red fill.",
+        "tonalRamp": [
+          "oklch(0.15 0.002 30)",
+          "oklch(0.25 0.003 30)",
+          "oklch(0.35 0.005 30)",
+          "oklch(0.45 0.005 30)",
+          "oklch(0.6 0.005 30)",
+          "oklch(0.75 0.003 30)",
+          "oklch(0.88 0.002 30)",
+          "oklch(0.95 0.001 30)"
+        ]
+      },
+      "stamp": {
+        "role": "tertiary",
+        "displayName": "Stamp Violet",
+        "canonical": "oklch(0.43 0.15 292)",
+        "hex": "#543999",
+        "purpose": "Every rubber-stamp state mark.",
+        "tonalRamp": [
+          "oklch(0.15 0.068 292)",
+          "oklch(0.25 0.105 292)",
+          "oklch(0.35 0.135 292)",
+          "oklch(0.45 0.15 292)",
+          "oklch(0.6 0.15 292)",
+          "oklch(0.75 0.105 292)",
+          "oklch(0.88 0.06 292)",
+          "oklch(0.95 0.03 292)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The name on the home page, once."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "hook": {
+        "displayName": "Hook",
+        "purpose": "The one question under the wordmark."
+      },
+      "door-verb": {
+        "displayName": "Door Verb",
+        "purpose": "The three closing actions."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-headings and the adoption-line title."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Opening paragraph of a section."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Clauses and prose, 60ch measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Docket navigation, chooser label, notes."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary action label."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "State marks only, uppercase."
+      },
+      "typed": {
+        "displayName": "Typed",
+        "purpose": "Filled blanks."
+      },
+      "digest": {
+        "displayName": "Digest",
+        "purpose": "Hashes, select values, code lines."
+      },
+      "source": {
+        "displayName": "Source",
+        "purpose": "Margin notes and readouts."
+      },
+      "sticker": {
+        "displayName": "Sticker",
+        "purpose": "Exhibit stickers and knot numerals."
+      },
+      "screen": {
+        "displayName": "Screen",
+        "purpose": "Verbatim terminal transcripts only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 1px 0 oklch(0.3 0.05 255 / 0.25), 0 18px 40px -18px oklch(0.2 0.08 255 / 0.55)",
+        "purpose": "The sheet on cover stock."
+      },
+      {
+        "name": "tape",
+        "value": "1px 2px 3px oklch(0.25 0.08 25 / 0.35)",
+        "purpose": "The red tape."
+      },
+      {
+        "name": "knot",
+        "value": "0 1px 2px oklch(0.2 0.08 25 / 0.4)",
+        "purpose": "A section knot on the tape."
+      },
+      {
+        "name": "act",
+        "value": "0 6px 14px -6px oklch(0.3 0.12 25 / 0.6)",
+        "purpose": "The primary action's soft drop."
+      },
+      {
+        "name": "seal",
+        "value": "drop-shadow(0 3px 2px oklch(0.25 0.1 25 / 0.35))",
+        "purpose": "Filter on the seal, following its scalloped edge."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-press",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Expo-out curve for the primary action and the seal press."
+      },
+      {
+        "name": "act-transition",
+        "value": "160ms",
+        "purpose": "Primary action hover lift (-1px) and press (+1px)."
+      },
+      {
+        "name": "seal-press",
+        "value": "700ms, 120ms delay",
+        "purpose": "The seal presses in on load (scale 1.18 to 1, blur 6px to 0); only with script and prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "scroll",
+        "value": "smooth",
+        "purpose": "In-page scrolling, only with prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "doors-stack",
+        "value": "40rem",
+        "purpose": "max-width: the three doors go to one column."
+      },
+      {
+        "name": "narrow",
+        "value": "48rem",
+        "purpose": "max-width: narrow tape, knots hidden, small seal, stacked tables, one-column foot."
+      },
+      {
+        "name": "margin-collapse",
+        "value": "62rem",
+        "purpose": "max-width: margin notes drop under their text; the adoption line becomes two columns."
+      }
+    ],
+    "focus": {
+      "value": "3px solid tape, offset 3px, radius 2px",
+      "onCover": "3px solid blueback-ink"
+    },
+    "materials": [
+      {
+        "name": "paper-noise",
+        "value": "fractal noise tile, white at 7% alpha, 240px",
+        "purpose": "Grain on the cover stock, with a faint radial highlight at 20% 10%."
+      },
+      {
+        "name": "guilloche-band",
+        "value": "9 interleaved sine strands, stroke 0.7, masked in guilloche green at 0.55",
+        "purpose": "Certificate border across the top 3.2rem of the sheet."
+      },
+      {
+        "name": "guilloche-rosette",
+        "value": "three layers of epitrochoids, stroke 0.6, masked in guilloche green at 0.32",
+        "purpose": "Plate printed under the home hero, clipped to the sheet."
+      },
+      {
+        "name": "ink-filter",
+        "value": "feTurbulence 0.9 + feDisplacementMap scale 1.6",
+        "purpose": "Inked-rubber edges on stamps."
+      },
+      {
+        "name": "withheld-hatch",
+        "value": "repeating-linear-gradient(-45deg, oklch(0.55 0.04 255 / 0.16) 0 2px, transparent 2px 7px)",
+        "purpose": "The consent-sentence blank this site never fills."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "act",
+      "description": "The red tab: the one binding act on a view, with an inline arrow.",
+      "html": "<a class=\"ds-act\" href=\"#\">Read the document <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8h9M8.5 4.5 12 8l-3.5 3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></a>",
+      "css": ".ds-act { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.9rem; padding: 0.7rem 1.25rem 0.7rem 1.1rem; background: var(--tape, oklch(0.53 0.185 27)); color: var(--on-tape, oklch(0.99 0.005 30)); font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-weight: 700; font-size: 1rem; letter-spacing: 0.01em; text-decoration: none; border-radius: 0; box-shadow: 0 6px 14px -6px oklch(0.3 0.12 25 / 0.6); transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms; } .ds-act svg { width: 1rem; height: 1rem; } .ds-act:hover { background: var(--tape-deep, oklch(0.43 0.16 25)); transform: translateY(-1px); } .ds-act:focus-visible { outline: 3px solid var(--tape, oklch(0.53 0.185 27)); outline-offset: 3px; } .ds-act:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Docket Navigation",
+      "kind": "nav",
+      "refersTo": "docket-link",
+      "description": "Wordmark and site links on the cover-stock strip above the sheet.",
+      "html": "<header class=\"ds-docket\"><a class=\"ds-mark\" href=\"#\">frompt</a><nav aria-label=\"Site\"><ul><li><a href=\"#\">Adopt</a></li><li><a href=\"#\" aria-current=\"page\">Catalog</a></li><li><a href=\"#\">Status</a></li></ul></nav></header>",
+      "css": ".ds-docket { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2.5rem; padding: 1.5rem 2rem; background: var(--blueback, oklch(0.47 0.105 252)); color: var(--blueback-ink, oklch(0.97 0.012 240)); font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); } .ds-mark { font-stretch: 125%; font-weight: 850; font-size: 1.35rem; letter-spacing: -0.01em; color: inherit; text-decoration: none; } .ds-docket ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.25rem 1.6rem; } .ds-docket nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 0.875rem; letter-spacing: 0.02em; color: inherit; text-decoration: none; border-bottom: 2px solid transparent; } .ds-docket nav a:hover { border-bottom-color: var(--blueback-soft, oklch(0.88 0.035 245)); } .ds-docket nav a[aria-current=\"page\"] { border-bottom-color: var(--blueback-ink, oklch(0.97 0.012 240)); } .ds-docket a:focus-visible { outline: 3px solid var(--blueback-ink, oklch(0.97 0.012 240)); outline-offset: 3px; } .ds-docket a:active { opacity: 0.85; }"
+    },
+    {
+      "name": "Adoption-Line Blanks",
+      "kind": "input",
+      "refersTo": "blank-fill",
+      "description": "Typed form blanks with numbered captions; the consent-sentence blank is hatched and never filled.",
+      "html": "<div class=\"ds-line\"><div class=\"ds-blank ds-withheld\"><span class=\"ds-fill\">in the document's last section</span><span class=\"ds-cap\"><b>1</b>consent sentence, never printed here</span></div><span class=\"ds-join\" aria-hidden=\"true\">-</span><div class=\"ds-blank\"><span class=\"ds-fill\">example-prompt</span><span class=\"ds-cap\"><b>2</b>prompt id</span></div><span class=\"ds-join\" aria-hidden=\"true\">-</span><div class=\"ds-blank\"><span class=\"ds-fill\"><span class=\"ds-digest\">0a1b2c3</span></span><span class=\"ds-cap\"><b>3</b>first seven of its SHA-256</span></div></div>",
+      "css": ".ds-line { display: grid; grid-template-columns: minmax(12rem, 1.5fr) auto minmax(8rem, 1fr) auto minmax(6rem, 0.55fr); align-items: end; gap: 1rem 0.5rem; padding: 1.5rem; background: var(--paper, oklch(0.968 0.013 165)); color: var(--ink, oklch(0.25 0.035 258)); font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); } .ds-blank { display: flex; flex-direction: column; gap: 0.45rem; min-width: 0; } .ds-fill { display: flex; align-items: flex-end; min-height: 2.6rem; padding: 0.35rem 0.1rem 0.2rem; border-bottom: 1.5px solid var(--ink, oklch(0.25 0.035 258)); font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); font-size: 1.05rem; line-height: 1.5; color: var(--typed, oklch(0.27 0.06 262)); overflow-wrap: anywhere; } .ds-digest { font-weight: 700; letter-spacing: 0.06em; } .ds-withheld .ds-fill { padding-left: 0.5rem; font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-size: 0.9rem; color: var(--ink-soft, oklch(0.40 0.03 255)); background: repeating-linear-gradient(-45deg, oklch(0.55 0.04 255 / 0.16) 0 2px, transparent 2px 7px); } .ds-cap { font-size: 0.78rem; line-height: 1.35; color: var(--ink-soft, oklch(0.40 0.03 255)); } .ds-cap b { font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); color: var(--ink, oklch(0.25 0.035 258)); margin-right: 0.3em; } .ds-join { font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); font-size: 1.2rem; padding-bottom: 1.9rem; color: var(--ink-soft, oklch(0.40 0.03 255)); }"
+    },
+    {
+      "name": "Chooser Select",
+      "kind": "input",
+      "refersTo": "chooser-select",
+      "description": "Square typewriter select that fills the adoption line from the catalog.",
+      "html": "<div class=\"ds-chooser\"><label for=\"ds-pick\">Fill it for another frompt</label><select id=\"ds-pick\" class=\"ds-select\"><option>example-prompt  1.0.0</option><option>another-prompt  2.1.0</option></select></div>",
+      "css": ".ds-chooser { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; padding: 1.5rem; background: var(--paper, oklch(0.968 0.013 165)); color: var(--ink, oklch(0.25 0.035 258)); font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); } .ds-chooser label { font-weight: 600; font-size: 0.875rem; } .ds-select { font: 700 1rem var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); color: var(--typed, oklch(0.27 0.06 262)); background-color: var(--paper, oklch(0.968 0.013 165)); border: 1.5px solid var(--ink, oklch(0.25 0.035 258)); border-radius: 0; padding: 0.55rem 2.4rem 0.55rem 0.8rem; min-height: 2.75rem; appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink, oklch(0.25 0.035 258)) 50%), linear-gradient(135deg, var(--ink, oklch(0.25 0.035 258)) 50%, transparent 50%); background-position: calc(100% - 1.15rem) 55%, calc(100% - 0.8rem) 55%; background-size: 0.36rem 0.36rem; background-repeat: no-repeat; } .ds-select:hover { background-color: var(--paper-shade, oklch(0.935 0.018 165)); } .ds-select:focus-visible { outline: 3px solid var(--tape, oklch(0.53 0.185 27)); outline-offset: 3px; } .ds-select:active { background-color: var(--paper-shade, oklch(0.935 0.018 165)); }"
+    },
+    {
+      "name": "Stamps",
+      "kind": "chip",
+      "refersTo": "stamp",
+      "description": "Protocol states as rubber-stamp marks: one violet ink, five shapes.",
+      "html": "<div class=\"ds-stamps\"><span class=\"ds-stamp ds-adopted\">Adopted <small>example-prompt v1.0.0</small></span><span class=\"ds-stamp ds-refused\">Refused</span><span class=\"ds-stamp ds-lapsed\">Lapsed</span><span class=\"ds-stamp ds-breach\">Terms not held</span><span class=\"ds-stamp ds-preview\">Preview</span></div>",
+      "css": ".ds-stamps { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1.5rem; background: var(--paper, oklch(0.968 0.013 165)); } .ds-stamp { display: inline-flex; align-items: center; gap: 0.5em; padding: 0.28em 0.7em; font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-stretch: 125%; font-weight: 850; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stamp, oklch(0.43 0.15 292)); transform: rotate(-3deg); } .ds-stamp small { font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); font-weight: 700; letter-spacing: 0.04em; font-size: 0.78rem; text-transform: none; } .ds-adopted { border: 3px double currentColor; } .ds-refused { background: var(--stamp, oklch(0.43 0.15 292)); color: var(--paper, oklch(0.968 0.013 165)); border: 2px solid var(--stamp, oklch(0.43 0.15 292)); } .ds-lapsed { border: 2px solid currentColor; border-radius: 999px; padding-inline: 1em; } .ds-breach { border: 3px dotted currentColor; transform: rotate(2deg); } .ds-preview { border: 2px dashed currentColor; }"
+    },
+    {
+      "name": "Tape, Knots and Ties",
+      "kind": "custom",
+      "refersTo": "knot",
+      "description": "The red tape down the sheet and a section knot carrying its roman numeral.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-tape\" aria-hidden=\"true\"></div><section class=\"ds-tie\"><a class=\"ds-knot\" href=\"#\" aria-label=\"i, the first section\">i</a><h2>Say the quiet part first.</h2></section></div>",
+      "css": ".ds-sheet { position: relative; padding: 2.5rem 1.5rem 2.5rem 6rem; background: var(--paper, oklch(0.968 0.013 165)); color: var(--ink, oklch(0.25 0.035 258)); box-shadow: 0 1px 0 oklch(0.3 0.05 255 / 0.25), 0 18px 40px -18px oklch(0.2 0.08 255 / 0.55); } .ds-tape { position: absolute; left: 2rem; top: -0.9rem; bottom: 1rem; width: 1.4rem; background: linear-gradient(90deg, var(--tape-deep, oklch(0.43 0.16 25)), var(--tape, oklch(0.53 0.185 27)) 30%, var(--tape, oklch(0.53 0.185 27)) 70%, var(--tape-deep, oklch(0.43 0.16 25))); box-shadow: 1px 2px 3px oklch(0.25 0.08 25 / 0.35); } .ds-tie { position: relative; } .ds-tie h2 { margin: 0; font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-stretch: 118%; font-weight: 800; font-size: 2rem; line-height: 1.05; letter-spacing: -0.02em; } .ds-knot { position: absolute; left: -4.6rem; top: 0.2em; width: 2.9rem; height: 1.6rem; background: var(--tape-deep, oklch(0.43 0.16 25)); color: var(--blueback-ink, oklch(0.97 0.012 240)); font: 700 0.75rem/1.6rem var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); text-align: center; text-decoration: none; letter-spacing: 0.04em; box-shadow: 0 1px 2px oklch(0.2 0.08 25 / 0.4); } .ds-knot:hover { background: var(--ink, oklch(0.25 0.035 258)); } .ds-knot:focus-visible { outline: 3px solid var(--tape, oklch(0.53 0.185 27)); outline-offset: 3px; } .ds-knot:active { background: var(--ink, oklch(0.25 0.035 258)); }"
+    },
+    {
+      "name": "Exhibits",
+      "kind": "card",
+      "refersTo": "transcript",
+      "description": "A recorded run: exhibit sticker, transcript on paper shade, outcome stamp.",
+      "html": "<div class=\"ds-exhibit\"><div class=\"ds-exhibit-head\"><span class=\"ds-sticker\">EXHIBIT A</span><h3>A URL alone is not an adoption</h3></div><pre class=\"ds-transcript\">&gt; fetch https://example.org/p.frompt.md\nNot adopting: no consent sentence, id or digest.</pre></div>",
+      "css": ".ds-exhibit { padding: 1.5rem; background: var(--paper, oklch(0.968 0.013 165)); color: var(--ink, oklch(0.25 0.035 258)); } .ds-exhibit-head { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1rem; } .ds-exhibit-head h3 { margin: 0; font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-stretch: 110%; font-weight: 750; font-size: 1.3rem; line-height: 1.2; } .ds-sticker { flex: none; margin-top: 0.3rem; padding: 0.25rem 0.5rem; font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); font-weight: 700; font-size: 0.72rem; letter-spacing: 0.06em; background: var(--paper, oklch(0.968 0.013 165)); border: 1.5px solid var(--ink, oklch(0.25 0.035 258)); } .ds-transcript { margin: 0; padding: 1.5rem; overflow-x: auto; background: var(--paper-shade, oklch(0.935 0.018 165)); border: 1px solid var(--rule, oklch(0.80 0.025 175)); font: 0.84rem/1.45 var(--screen, ui-monospace, Menlo, Consolas, monospace); color: var(--ink, oklch(0.25 0.035 258)); white-space: pre; }"
+    },
+    {
+      "name": "Source Note",
+      "kind": "custom",
+      "refersTo": "source-note",
+      "description": "Every claim carries its source in a typewriter margin note.",
+      "html": "<div class=\"ds-with-margin\"><p>Same mechanism, byte for byte. What differs is consent, declaration, announcement and an end.</p><p class=\"ds-source\">Source: protocol spec, section 0</p></div>",
+      "css": ".ds-with-margin { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; gap: 1rem 2.5rem; align-items: start; padding: 1.5rem; background: var(--paper, oklch(0.968 0.013 165)); color: var(--ink, oklch(0.25 0.035 258)); font-family: var(--display, \"Archivo\", \"Helvetica Neue\", Arial, sans-serif); font-size: 1.05rem; line-height: 1.6; } .ds-with-margin p { margin: 0; max-width: 60ch; } .ds-source { padding-top: 0.6rem; border-top: 1px solid var(--rule, oklch(0.80 0.025 175)); font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); font-size: 0.8rem; line-height: 1.45; color: var(--ink-soft, oklch(0.40 0.03 255)); }"
+    },
+    {
+      "name": "Code Line",
+      "kind": "custom",
+      "refersTo": "codeline",
+      "description": "A command to copy, ruled above and below, scrolling instead of wrapping.",
+      "html": "<code class=\"ds-codeline\">fp-verify example-prompt 1.0.0</code>",
+      "css": ".ds-codeline { display: block; padding: 0.9rem 1rem 0.7rem; background: var(--paper-shade, oklch(0.935 0.018 165)); color: var(--typed, oklch(0.27 0.06 262)); font: 700 0.95rem/1.55 var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); border-top: 1.5px solid var(--ink, oklch(0.25 0.035 258)); border-bottom: 1.5px solid var(--ink, oklch(0.25 0.035 258)); overflow-x: auto; white-space: pre; }"
+    },
+    {
+      "name": "The Seal",
+      "kind": "custom",
+      "refersTo": "seal",
+      "description": "The red wafer seal carrying the chosen digest; the only animated object.",
+      "html": "<svg class=\"ds-seal\" viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Seal bearing a digest\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"currentColor\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"oklch(0.97 0.02 30 / 0.55)\" stroke-width=\"0.8\"/><circle cx=\"60\" cy=\"60\" r=\"31\" fill=\"none\" stroke=\"oklch(0.97 0.02 30 / 0.55)\" stroke-width=\"0.8\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" class=\"ds-core\">0a1b2c3</text><text x=\"60\" y=\"77\" text-anchor=\"middle\" class=\"ds-sub\">SHA-256</text></svg>",
+      "css": ".ds-seal { width: 9rem; aspect-ratio: 1; color: var(--seal, oklch(0.46 0.17 24)); transform: rotate(-8deg); filter: drop-shadow(0 3px 2px oklch(0.25 0.1 25 / 0.35)); } .ds-seal text { font-family: var(--typewriter, \"Courier Prime\", \"Courier New\", Courier, monospace); fill: var(--seal-ink, oklch(0.97 0.02 30)); font-weight: 700; } .ds-core { font-size: 14px; letter-spacing: 1px; } .ds-sub { font-size: 12px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Instrument of Adoption",
+    "overview": "The site is a legal instrument, a form that has no force until someone executes it, because a frompt has no force until a pilot adopts it. Blue-back cover stock is the ground and every frame. On it lies one sheet of pale security paper printed with fine-line guilloche in green-grey. A single red tape runs down the sheet and ties every section to it, a red wafer seal carries the chosen frompt's digest, and protocol states are rubber-stamp marks in violet ink. Archivo, expanded and heavy, sets the engraved form headings; Archivo at normal width carries the clauses; Courier Prime is the typewriter that fills the blanks.\n\nThe system refuses the category default for agent tooling: the dark terminal with a glowing prompt, and its opposite, the cream essay. Everything a reader might copy or verify is typed, every claim has a source in the margin, and every state can be told apart in greyscale by the shape of its stamp. The page reads like a document, not a dashboard.\n\nTwo places where the build departs from the direction it was drawn from, and the build is the record: the tape runs down the sheet's left gutter (the direction placed its entry at the top right), and the primary action reads \"Read the document\".",
+    "keyCharacteristics": [
+      "One paper sheet on blue cover stock, square-cornered, lifted by a soft shadow.",
+      "One red tape, one seal, one red primary action: red marks only what binds.",
+      "Two families: Archivo (variable width and weight) for the form, Courier Prime for every filled value.",
+      "States as stamp shapes in one violet ink, never as a colour code.",
+      "Guilloche plates, paper noise and a light ink displacement give the paper its material; nothing glows."
+    ],
+    "rules": [
+      {
+        "name": "The Red Binds Rule",
+        "body": "Red appears only on things that bind: the tape and its knots, the seal, and the one primary action per view. It is never a decoration, a heading colour or a status colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamp Ink Rule",
+        "body": "All protocol states share one violet ink. What tells them apart is the stamp's shape, so the meaning survives greyscale and colour blindness.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typewriter Fills the Blanks Rule",
+        "body": "Anything a reader might copy, compare or verify (a digest, an id, a URL, a command, a source) is set in Courier Prime in Typewriter Ink. Archivo sets the form around it, never the values.",
+        "section": "typography"
+      },
+      {
+        "name": "The Engraved Heading Rule",
+        "body": "Headings use Archivo widened (110% to 125%) and heavy (750 to 880). Running text stays at normal width and weight 400.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Tape Rule",
+        "body": "One red tape runs the length of the sheet, and every section is a tie on it. On the home page each tie shows a knot with a lower-case roman numeral that links to its section. Nothing floats free of the tape.",
+        "section": "layout"
+      },
+      {
+        "name": "The Margin Source Rule",
+        "body": "Every quoted exhibit and every claim carries its source (transcript, spec section, manifest) in a typewriter margin note under a hairline rule.",
+        "section": "layout"
+      },
+      {
+        "name": "The Paper Is Flat Rule",
+        "body": "If it is printed, typed or stamped on the sheet, it has no shadow. Only the sheet, the tape, the knots, the seal and the primary action have depth.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Form Rule",
+        "body": "Every box on the sheet has square corners. Roundness means a seal or a dated stamp, nothing else.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** set every digest, id, URL and command in Courier Prime, and digests at 700 with 0.06em tracking.",
+      "**Do** mark every protocol state with a stamp whose shape differs (double box, solid, round, dotted, dashed) and whose word names the state.",
+      "**Do** tie each new section to the tape and give each claim a margin source note.",
+      "**Do** keep the focus ring at 3px Tape Red with a 3px offset on paper, and Cover Ink on cover stock.",
+      "**Do** keep interactive targets at least 44px tall on the docket and 2.75rem or more on the sheet.",
+      "**Do** keep transcripts and code as real text, never images.",
+      "**Do** gate every animation behind prefers-reduced-motion, and keep the page complete without script."
+    ],
+    "donts": [
+      "**Don't** build the dark terminal with a glowing prompt, or the cream essay page.",
+      "**Don't** use red for anything but the tape, the knots, the seal and the one primary action.",
+      "**Don't** let colour alone carry a state; a state without its stamp shape is incomplete.",
+      "**Don't** round the corners of boxes, buttons or fields; only the seal and the lapsed stamp are round.",
+      "**Don't** put shadows on anything printed on the sheet.",
+      "**Don't** use a stamp to rate, approve or rank a prompt; stamps record protocol states only.",
+      "**Don't** fill the consent-sentence blank or set a consent sentence anywhere on the site.",
+      "**Don't** load fonts or scripts from a third party."
+    ]
+  }
+}
