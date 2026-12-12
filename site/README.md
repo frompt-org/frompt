@@ -11,8 +11,22 @@ framework, no analytics, no third-party requests. Fonts are self-hosted.
   then http://127.0.0.1:8000/.
 
 It is built to be served at the root of `https://frompt.org/`, the canonical address in
-every page's `<link rel="canonical">` and social tags; `frompt.dev` is meant to redirect
-there. Copy the folder as it is to any static host. Nothing is deployed yet.
+every page's `<link rel="canonical">` and social tags. Since 2026-12-12 it is deployed at
+`https://frompt.dev/` (see *Deploy*); `frompt.org` does not serve it yet.
+
+## Deploy
+
+The site runs on Cloudflare as an assets-only Worker named `frompt-site`, with `frompt.dev`
+as its custom domain. `cloudflare.config.ts` holds those settings, and `.assetsignore` lists
+the files in this folder that are not published (this README, the design record, `tools/`).
+
+- `npm ci` installs the `cf` CLI at the version pinned in `package.json`.
+- `npx cf deploy . --dry-run` builds the upload without sending anything.
+- `npx cf deploy .` publishes. It needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
+  in the environment; neither belongs in this repository.
+
+The host serves `adopt.html` at `/adopt` and answers the `.html` address with a redirect
+there (307). Links between pages keep the `.html` form so the site still opens from disk.
 
 ## Pages
 

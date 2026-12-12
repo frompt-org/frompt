@@ -7,3 +7,7 @@
 .impeccable/build/
 .impeccable/reference/
 .impeccable/live/
+
+# Deploy tooling (the cf CLI) and its build output.
+node_modules/
+.cloudflare/

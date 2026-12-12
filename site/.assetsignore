@@ -1,0 +1,16 @@
+# Files in this folder that are not part of the published site.
+# Syntax is the same as .gitignore; a leading slash anchors to this folder.
+/.assetsignore
+/.gitignore
+/.impeccable/
+/.cloudflare/
+/.wrangler/
+/node_modules/
+/tools/
+/README.md
+/DESIGN.md
+/PRODUCT.md
+/cloudflare.config.ts
+/wrangler.config.ts
+/package.json
+/package-lock.json
