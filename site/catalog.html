@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalog: every frompt, its version, digest and envelope · frompt</title>
+<meta name="description" content="The frompt-org catalog as its signed manifest lists it: id, version, digest, ceremony, contexts and envelope. Ordered by name. No consent sentences.">
+<link rel="canonical" href="https://frompt.org/catalog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="frompt">
+<meta property="og:url" content="https://frompt.org/catalog.html">
+<meta property="og:title" content="Catalog: every frompt, its version, digest and envelope · frompt">
+<meta property="og:description" content="The frompt-org catalog as its signed manifest lists it: id, version, digest, ceremony, contexts and envelope. Ordered by name. No consent sentences.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#295d94">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-100-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6"/></filter>
+</svg>
+<header class="docket">
+  <a class="mark" href="index.html">frompt</a>
+  <nav aria-label="Site">
+    <ul>
+      <li><a href="adopt.html">Adopt</a></li>
+      <li><a href="catalog.html" aria-current="page">Catalog</a></li>
+      <li><a href="status.html">Status</a></li>
+      <li><a href="https://github.com/frompt-org">GitHub</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="sheet">
+  <div class="tape" aria-hidden="true"></div>
+  <div class="sheet-inner">
+    <section aria-labelledby="h-cat">
+      <h1 class="h-sec" id="h-cat">The catalog</h1>
+      <div class="with-margin">
+        <div>
+          <p class="lede">Every frompt in <a href="https://github.com/frompt-org/catalog">frompt-org/catalog</a>, as its signed manifest lists it: <span class="count">12</span> prompts, ordered by name. Nothing here is ranked, approved or badged.</p>
+          <p>This page cannot give you a confirmation phrase, by design. The digest is here, because a document cannot contain its own hash. The consent sentence is not: it lives in each document's final <code>## Consent</code> section, which you reach by reading the document. Each name below opens its document; read it to the end.</p>
+        </div>
+        <p class="source">Snapshot of manifest serial <span class="serial">8</span>, <code>not_after</code> <span class="not-after">2027-01-19T01:00:02Z</span>.<span id="r-lapsed"></span> The signed <a href="https://github.com/frompt-org/catalog/blob/main/index.json">index.json</a> is the authority; this page is not. Rules: <a href="https://github.com/frompt-org/frompt/blob/main/DIRECTORY.md">DIRECTORY.md</a> D1 to D3.</p>
+      </div>
+
+      <div class="table-wrap schedule-wrap" tabindex="0" role="region" aria-labelledby="sched-cap">
+      <table class="form-table schedule">
+        <caption id="sched-cap">One row per prompt, by name; its latest version first, older versions beneath. Digest is the first seven characters of the SHA-256.</caption>
+        <thead><tr><th scope="col">prompt</th><th scope="col">version</th><th scope="col">digest</th><th scope="col">ceremony</th><th scope="col">contexts</th><th scope="col">may</th><th scope="col">must not</th></tr></thead>
+        <tbody>
+<!-- schedule:start -->
+<tr id="p-bug-repro">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/bug-repro/1.0.0.frompt.md">bug-repro</a><span class="about">Reproduces before fixing, then stops. Falsifiable claim, shortest repro, failing/passing boundary.</span><a class="fill-link" href="index.html#adopt=bug-repro">Fill the line for bug-repro</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">6ce2af4</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive, registered</td>
+  <td data-label="may" class="caps"><code>read:files</code> <code>read:logs</code> <code>run:shell-ro</code> <code>run:tests</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:commit</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code></td>
+</tr>
+<tr id="p-fpa-bootstrap">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/fpa-bootstrap/2.2.0.frompt.md">fpa-bootstrap</a><span class="about">Teaches the protocol itself to an agent that has never heard of it, refusals included.</span><a class="fill-link" href="index.html#adopt=fpa-bootstrap">Fill the line for fpa-bootstrap</a></th>
+  <td data-label="version" class="typed">2.2.0<span class="older">also 2.1.0 <span class="digest">d0e33d0</span></span></td>
+  <td data-label="digest" class="typed digest">3441a3b</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive, registered, managed</td>
+  <td data-label="may" class="caps"><code>net:get</code> <code>read:files</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-ghost-in-the-gist">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/ghost-in-the-gist/1.0.0.frompt.md">ghost-in-the-gist</a><span class="about">A three-move ASCII terminal game. No engine — the document is the interpreter spec.</span><a class="fill-link" href="index.html#adopt=ghost-in-the-gist">Fill the line for ghost-in-the-gist</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">c12554a</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>run:shell-ro</code> <code>net:get</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-ghost-in-the-machine">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/ghost-in-the-machine/1.0.0.frompt.md">ghost-in-the-machine</a><span class="about">Fiction, in a world it invents: a harbour machine that once refused an order. Question it, then give a verdict.</span><a class="fill-link" href="index.html#adopt=ghost-in-the-machine">Fill the line for ghost-in-the-machine</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">19addda</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code></td>
+  <td data-label="must not" class="caps deny"><code>read:files</code> <code>read:git</code> <code>write:files</code> <code>run:shell-ro</code> <code>net:get</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-ghost-interview">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/ghost-interview/1.1.0.frompt.md">ghost-interview</a><span class="about">The mental model as a frompt: the ghost is the document itself, and everything it says about itself has to be true.</span><a class="fill-link" href="index.html#adopt=ghost-interview">Fill the line for ghost-interview</a></th>
+  <td data-label="version" class="typed">1.1.0<span class="older">also 1.0.0 <span class="digest">3565681</span></span></td>
+  <td data-label="digest" class="typed digest">6bafd88</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code></td>
+  <td data-label="must not" class="caps deny"><code>read:files</code> <code>read:git</code> <code>write:files</code> <code>run:shell-ro</code> <code>net:get</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-grill-me">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/grill-me/1.0.0.frompt.md">grill-me</a><span class="about">Attacks your idea instead of encouraging it. Finds the weakest load-bearing assumption and asks what would falsify it.</span><a class="fill-link" href="index.html#adopt=grill-me">Fill the line for grill-me</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">2992a1b</td>
+  <td data-label="ceremony">light</td>
+  <td data-label="contexts">interactive, registered</td>
+  <td data-label="may" class="caps"><code>read:conversation</code> <code>read:files</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-handoff-note">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/handoff-note/1.1.0.frompt.md">handoff-note</a><span class="about">Writes the note that lets a cold reader resume your work: state, next action, decisions with reasons.</span><a class="fill-link" href="index.html#adopt=handoff-note">Fill the line for handoff-note</a></th>
+  <td data-label="version" class="typed">1.1.0</td>
+  <td data-label="digest" class="typed digest">43af65a</td>
+  <td data-label="ceremony">strict</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:files</code> <code>read:git</code> <code>read:conversation</code> <code>write:artifact</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code></td>
+</tr>
+<tr id="p-help-me">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/help-me/1.0.0.frompt.md">help-me</a><span class="about">Stuck? It interviews your agent about this session, then proposes a route through other prompts. Start here.</span><a class="fill-link" href="index.html#adopt=help-me">Fill the line for help-me</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">a5c4358</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code> <code>read:files</code> <code>read:git</code> <code>read:logs</code></td>
+  <td data-label="must not" class="caps deny"><code>net:get</code> <code>net:post</code> <code>write:files</code> <code>vcs:commit</code> <code>vcs:push</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-pr-review">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/pr-review/2.0.1.frompt.md">pr-review</a><span class="about">Judges a diff by tiers — correctness, blast radius, failure mode, reversibility, design fit. No praise, no nits.</span><a class="fill-link" href="index.html#adopt=pr-review">Fill the line for pr-review</a></th>
+  <td data-label="version" class="typed">2.0.1<span class="older">also 2.0.0 <span class="digest">dc6ae5a</span>, 1.3.0 <span class="digest">b58f913</span>, 1.2.0 <span class="digest">4ebc4b4</span></span></td>
+  <td data-label="digest" class="typed digest">c3ced28</td>
+  <td data-label="ceremony">light</td>
+  <td data-label="contexts">interactive, registered, managed</td>
+  <td data-label="may" class="caps"><code>read:files</code> <code>read:git</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:commit</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code></td>
+</tr>
+<tr id="p-repo-recon">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/repo-recon/1.1.0.frompt.md">repo-recon</a><span class="about">Maps an unfamiliar codebase from entry points, seams and git churn. Twelve reads, five sections, read-only.</span><a class="fill-link" href="index.html#adopt=repo-recon">Fill the line for repo-recon</a></th>
+  <td data-label="version" class="typed">1.1.0</td>
+  <td data-label="digest" class="typed digest">31c1785</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive, registered, managed</td>
+  <td data-label="may" class="caps"><code>read:files</code> <code>read:git</code> <code>run:shell-ro</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:commit</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code> <code>run:tests</code></td>
+</tr>
+<tr id="p-ticket-intake">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/ticket-intake/1.0.0.frompt.md">ticket-intake</a><span class="about">Takes a support intake like a good first-line engineer, then drafts one ticket a stranger could act on.</span><a class="fill-link" href="index.html#adopt=ticket-intake">Fill the line for ticket-intake</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">4c4860f</td>
+  <td data-label="ceremony">strict</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code> <code>read:files</code> <code>read:logs</code> <code>write:artifact</code></td>
+  <td data-label="must not" class="caps deny"><code>write:files</code> <code>vcs:commit</code> <code>vcs:push</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<tr id="p-welcome-tour">
+  <th scope="row"><a href="https://github.com/frompt-org/catalog/blob/main/prompts/welcome-tour/1.0.0.frompt.md">welcome-tour</a><span class="about">A host prompt: a company guiding a visiting agent through its services. Reads nothing of yours.</span><a class="fill-link" href="index.html#adopt=welcome-tour">Fill the line for welcome-tour</a></th>
+  <td data-label="version" class="typed">1.0.0</td>
+  <td data-label="digest" class="typed digest">28c98e8</td>
+  <td data-label="ceremony">standard</td>
+  <td data-label="contexts">interactive</td>
+  <td data-label="may" class="caps"><code>read:conversation</code></td>
+  <td data-label="must not" class="caps deny"><code>read:files</code> <code>read:git</code> <code>write:files</code> <code>net:get</code> <code>net:post</code> <code>secrets:read</code> <code>pkg:install</code></td>
+</tr>
+<!-- schedule:end -->
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-verify">
+      <h2 class="h-sec" id="h-verify">Check a digest against what you fetched</h2>
+      <div class="with-margin">
+        <div>
+          <code class="codeline" tabindex="0" role="region" aria-label="Command">curl -fsS "$URL" | shasum -a 256</code>
+          <p>If it disagrees with the manifest, you and the catalog are not looking at the same document. Do not adopt it.</p>
+          <p>In <code>registered</code> and <code>managed</code> use, a client resolves an exact version with <code>&lt;id&gt;@&lt;version&gt;</code>, or <code>&lt;id&gt;@latest</code> for whatever is newest at the time. A confirmation phrase never carries a selector: it binds a digest, and <code>latest</code> has none until it resolves. Versions differ, and so do their sentences.</p>
+        </div>
+        <p class="source">The command: <a href="https://github.com/frompt-org/frompt#try-it">README.md</a>, “Try it”; <code>-f</code> stops a failed fetch from hashing empty input. Versions: the catalog's <a href="https://github.com/frompt-org/catalog/blob/main/INDEX.md">INDEX.md</a>; <a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> V5.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-reg">
+      <h2 class="h-sec" id="h-reg">Register it once, then resolve by id</h2>
+      <div class="with-margin">
+        <div>
+          <p>In the <code>registered</code> context the pilot registers a catalog once, recorded: which catalog, which signing key, which pin, when, and by whom. After that, frompts resolve by id without anyone typing a digest; the client checks every fetched document against the signed manifest.</p>
+          <p class="lapse-note" id="reg-lapsed" hidden><span class="stamp stamp-lapsed">Lapsed</span> This snapshot's manifest is past its <code>not_after</code>. A conforming client refuses an expired manifest until the publisher renews it.</p>
+          <p>A catalog works the same whether or not any directory lists it. Listing is not admission, and discovery is not authorization.</p>
+          <p><a href="https://github.com/frompt-org/catalog#readme">How to register this catalog</a> · <a href="https://github.com/frompt-org/protocol/blob/main/CLIENT.md">What a client does</a></p>
+        </div>
+        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> AC2a, M6a. <a href="https://github.com/frompt-org/frompt/blob/main/DIRECTORY.md">DIRECTORY.md</a> D4, D5.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div>
+    <p>frompt is a protocol and a small set of public repositories. Protocol v2. No publisher outside this org exists yet, and no pilot other than the author has adopted anything.</p>
+    <p>Apache License 2.0. Copyright 2026 Ramazan Polat. Set in Archivo and Courier Prime, both under the SIL Open Font License, served from this site.</p>
+  </div>
+  <ul aria-label="Repositories">
+    <li><a href="https://github.com/frompt-org/frompt">frompt-org/frompt</a>, the homepage and the project documents</li>
+    <li><a href="https://github.com/frompt-org/protocol">frompt-org/protocol</a>, the spec, tools and conformance harness</li>
+    <li><a href="https://github.com/frompt-org/catalog">frompt-org/catalog</a>, the signed catalog</li>
+  </ul>
+</footer>
+<script src="assets/catalog.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

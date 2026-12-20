@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-12-11T23:15:56.658Z",
+        "reason": "The only repeating gradient is the hatch on the withheld consent-sentence blank: a form convention for a field this site must not fill (DIRECTORY.md D2). It carries meaning, not decoration."
+      }
+    ]
+  }
+}

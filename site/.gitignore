@@ -1,0 +1,13 @@
+# Impeccable (the design tool used to build this site): machine-local settings and runtime state.
+# Its runtime folders also ignore themselves; these lines keep that true if they are recreated.
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/build/
+.impeccable/reference/
+.impeccable/live/
+
+# Deploy tooling (the cf CLI) and its build output.
+node_modules/
+.cloudflare/

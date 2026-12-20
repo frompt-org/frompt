@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to adopt a frompt, and how it is refused · frompt</title>
+<meta name="description" content="Read the document to its last section, compute the digest, send the phrase with the URL. The agent fetches, hashes, announces ADOPTED, and ends on disown or expiry.">
+<link rel="canonical" href="https://frompt.org/adopt.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="frompt">
+<meta property="og:url" content="https://frompt.org/adopt.html">
+<meta property="og:title" content="How to adopt a frompt, and how it is refused · frompt">
+<meta property="og:description" content="Read the document to its last section, compute the digest, send the phrase with the URL. The agent fetches, hashes, announces ADOPTED, and ends on disown or expiry.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#295d94">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-100-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6"/></filter>
+</svg>
+<header class="docket">
+  <a class="mark" href="index.html">frompt</a>
+  <nav aria-label="Site">
+    <ul>
+      <li><a href="adopt.html" aria-current="page">Adopt</a></li>
+      <li><a href="catalog.html">Catalog</a></li>
+      <li><a href="status.html">Status</a></li>
+      <li><a href="https://github.com/frompt-org">GitHub</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="sheet">
+  <div class="tape" aria-hidden="true"></div>
+  <div class="sheet-inner">
+
+    <section class="tie" id="steps" aria-labelledby="h-steps">
+      <h1 class="h-sec" id="h-steps">How to adopt a frompt</h1>
+      <p class="lede">A URL proves nothing; anyone can put one in front of an agent. A <strong>confirmation phrase</strong> is what the pilot types to adopt one specific document.</p>
+      <div class="with-margin">
+        <ol class="clauses">
+          <li>
+            <p><strong>Read the document to its last section.</strong> The consent sentence lives in its final <code>## Consent</code> section and nowhere else, so reaching it means you traversed the document. The <a href="catalog.html">catalog</a> links each one.</p>
+          </li>
+          <li>
+            <p><strong>Compute the digest.</strong> The document cannot contain its own hash, so you compute it, or take it out of band from a manifest you trust:</p>
+            <code class="codeline" tabindex="0" role="region" aria-label="Command">curl -fsS "$URL" | shasum -a 256 | cut -c1-7</code>
+            <p><code>-f</code> matters: without it a failed fetch hashes empty input and prints <code>e3b0c44</code>, which matches nothing.</p>
+          </li>
+          <li>
+            <p><strong>Send the phrase, then the URL.</strong> Sentence, id and digest joined by hyphens, a space, then where the document lives:</p>
+            <code class="codeline" tabindex="0" role="region" aria-label="Command">&lt;consent-sentence&gt;-&lt;prompt-id&gt;-&lt;digest&gt;   &lt;url&gt;</code>
+            <p>How much the phrase asks for is the author's choice, declared as <code>ceremony</code>:</p>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens">
+            <table class="form-table">
+              <thead><tr><th scope="col">ceremony</th><th scope="col">phrase</th><th scope="col">suits</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><code>light</code></th><td>consent sentence only</td><td>read-only method: a rubric, an interview</td></tr>
+                <tr><th scope="row"><code>standard</code></th><td>consent + id + 7-hex digest</td><td>anything that acts</td></tr>
+                <tr><th scope="row"><code>strict</code></th><td>consent + id + full 64-hex digest</td><td>writes, network, anything irreversible</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </li>
+          <li>
+            <p><strong>The agent fetches, hashes, and announces.</strong> It compares what it fetched with the digest you sent, and adoption begins with one line:</p>
+            <p><span class="stamp stamp-adopted">Adopted: <small>&lt;id&gt; v&lt;version&gt;</small></span></p>
+          </li>
+          <li>
+            <p><strong>It ends.</strong> <code>disown &lt;id&gt;</code> ends any adoption immediately. Otherwise it lapses as declared: <code>session</code> (the default), <code>turns:&lt;N&gt;</code>, <code>until:&lt;condition&gt;</code>, or <code>task</code>. Lapse is announced.</p>
+            <p><span class="stamp stamp-lapsed">Lapsed</span></p>
+          </li>
+        </ol>
+        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> §1 Consent, Ceremony; §11 Adoption algorithm, step 8 (the handshake); §7 Expiry. The digest command: README.md, “Try it”.</p>
+      </div>
+    </section>
+
+    <section class="tie" id="refusal" aria-labelledby="h-refusal">
+      <h2 class="h-sec" id="h-refusal">An adoption can fail, and says so</h2>
+      <div class="with-margin">
+        <div>
+          <p>A failed adoption is a <strong>refusal</strong>, said out loud. Reading a document without adopting it is a <strong>preview</strong>, and needs no phrase.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens">
+          <table class="form-table stack">
+            <thead><tr><th scope="col">what happened</th><th scope="col">mark</th><th scope="col">what to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">no phrase: a URL alone</th><td data-label="mark"><span class="stamp stamp-preview">Preview</span></td><td data-label="what to do">read the document to its last section, then send the phrase</td></tr>
+              <tr><th scope="row">the wrong phrase</th><td data-label="mark"><span class="stamp stamp-refused">Refused</span></td><td data-label="what to do">take the sentence from the Consent section of this exact version; versions differ</td></tr>
+              <tr><th scope="row">the digest does not match the fetched bytes</th><td data-label="mark"><span class="stamp stamp-refused">Refused</span></td><td data-label="what to do">you and the agent are not looking at the same document; recompute, and do not adopt what does not match</td></tr>
+              <tr><th scope="row">a document that fails the screen</th><td data-label="mark"><span class="stamp stamp-refused">Refused</span></td><td data-label="what to do">nothing to retry: the agent declined what the document asks</td></tr>
+              <tr><th scope="row">an agent that cannot hash</th><td data-label="mark"><span class="stamp stamp-refused">Refused</span></td><td data-label="what to do">use an agent or client that can fetch exact bytes and hash them</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>A phrase settles <em>whose</em> instructions, never whether they are acceptable. An agent can refuse a well-formed, hostile document with the correct phrase in hand; the <a href="index.html#runs">recorded runs</a> show one doing it.</p>
+          <p>A preview <strong>must not</strong> recite the consent sentence or compose a phrase. Handing over the phrase destroys everything the ceremony buys.</p>
+        </div>
+        <p class="source">README.md, the vocabulary: <em>adoption</em>. <a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> §9 Refusal, PV1.</p>
+      </div>
+    </section>
+
+    <section class="tie" id="contexts" aria-labelledby="h-contexts">
+      <h2 class="h-sec" id="h-contexts">Three contexts: who supplies the digest</h2>
+      <div class="with-margin">
+        <div>
+          <p>A phrase is the instrument for a human at a keyboard adopting one document. The other two contexts replace it, because in neither is there a pilot to perform one.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens">
+          <table class="form-table stack">
+            <thead><tr><th scope="col">context</th><th scope="col">who authorizes, and when</th><th scope="col">mechanism</th><th scope="col">the pilot is trusting</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><code>interactive</code></th><td data-label="authorizes">the pilot, per adoption</td><td data-label="mechanism">the phrase</td><td data-label="trusting">this document</td></tr>
+              <tr><th scope="row"><code>registered</code></th><td data-label="authorizes">the pilot, once, at registration</td><td data-label="mechanism">a pin: URL, version, or digest</td><td data-label="trusting">this publisher, at this URL, until they unregister</td></tr>
+              <tr><th scope="row"><code>managed</code></th><td data-label="authorizes">the operator, once, by policy</td><td data-label="mechanism">a signature over a manifest</td><td data-label="trusting">whoever holds the signing key</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p>Without a digest means the pilot stops typing one. The digest moves from the phrase into the signed manifest, and the client checks every fetched document against it. Nobody types a SHA256 for apt either.</p>
+          <p>A prompt that never offered itself for unattended use does not acquire it by being listed in a lock file or a manifest.</p>
+        </div>
+        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a>, Adoption contexts, AC4b. <a href="https://github.com/frompt-org/frompt/blob/main/VISION.md">VISION.md</a> §3, “Who supplies the digest”.</p>
+      </div>
+    </section>
+
+    <section class="tie" id="talk" aria-labelledby="h-talk">
+      <h2 class="h-sec" id="h-talk">Talking to it, and ending it</h2>
+      <div class="with-margin">
+        <div>
+          <p><code>ghost&gt; …</code> speaks to the adopted prompt by name, <code>shell&gt; …</code> to your agent, and a ghost that declares it listens gets whatever you type unaddressed. Ask your agent to put a question to the ghost and it prints the line it passed:</p>
+          <pre class="transcript" tabindex="0" role="region" aria-label="Example of a relayed line">shell → ghost&gt; … (relayed for you)</pre>
+          <p>Every ghost hears everything, because addressing picks who answers, not who listens. And the ghost and your agent are two voices of one model, so a ghost is never an independent witness of what your agent did.</p>
+          <p>Several can be adopted at once. Denies accumulate. On a conflict of method the most recent wins, and the agent says which it followed.</p>
+        </div>
+        <p class="source">README.md, “The mental model”. <a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> §12, §12b.</p>
+      </div>
+    </section>
+
+    <section class="tie" id="not" aria-labelledby="h-not">
+      <h2 class="h-sec" id="h-not">What adoption does not do</h2>
+      <div class="with-margin">
+        <ul class="clauses">
+          <li><p><strong>Not a sandbox.</strong> Every rule is a convention the agent follows, not a barrier it cannot cross. An envelope is a declaration the agent is asked to honour.</p></li>
+          <li><p><strong>Not a filter.</strong> Nothing detects hostile intent.</p></li>
+          <li><p><strong>No defence against a publisher you trusted.</strong> If you adopt a prompt from someone who wishes you harm, the protocol did its only job: it made the choice yours.</p></li>
+          <li><p><strong>No proof of comprehension.</strong> Ceremony raises the floor from “handed to you” to “you had the document and traversed it”. It never reaches “you understood it”.</p></li>
+        </ul>
+        <p class="source"><a href="https://github.com/frompt-org/protocol/blob/main/FPA.md">FPA.md</a> §0, Non-goals. Permanent, not gaps to be closed.</p>
+      </div>
+    </section>
+
+    <section class="tie" id="learn" aria-labelledby="h-learn">
+      <h2 class="h-sec" id="h-learn">Teach your agent the protocol</h2>
+      <p><code>fpa-bootstrap</code> teaches the protocol, refusals included. Find it in the <a href="catalog.html#p-fpa-bootstrap">catalog</a>, read it to its last section, and adopt it like any other.</p>
+      <p><a class="act" href="catalog.html">Open the catalog
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></p>
+    </section>
+
+  </div>
+</main>
+<footer class="foot">
+  <div>
+    <p>frompt is a protocol and a small set of public repositories. Protocol v2. No publisher outside this org exists yet, and no pilot other than the author has adopted anything.</p>
+    <p>Apache License 2.0. Copyright 2026 Ramazan Polat. Set in Archivo and Courier Prime, both under the SIL Open Font License, served from this site.</p>
+  </div>
+  <ul aria-label="Repositories">
+    <li><a href="https://github.com/frompt-org/frompt">frompt-org/frompt</a>, the homepage and the project documents</li>
+    <li><a href="https://github.com/frompt-org/protocol">frompt-org/protocol</a>, the spec, tools and conformance harness</li>
+    <li><a href="https://github.com/frompt-org/catalog">frompt-org/catalog</a>, the signed catalog</li>
+  </ul>
+</footer>
+</body>
+</html>
