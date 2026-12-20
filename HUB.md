@@ -1,6 +1,6 @@
 # Hub — frompts at an address that does not move
 
-**Status: draft.** Nothing described here is built. This document proposes how a hosted service, **frompt.dev**, serves frompts worldwide the way npm serves packages and a container registry serves images, without becoming something the protocol depends on. When accepted, it changes the domain plan in [`VISION.md`](VISION.md) and [`DIRECTORY.md`](DIRECTORY.md), and the rules marked *amended* in [`FPA.md`](https://github.com/frompt-org/protocol/blob/main/FPA.md).
+**Status: draft.** Nothing described here is built. This document proposes how a hosted service, **frompt.dev**, serves frompts worldwide the way npm serves packages and a container registry serves images, without becoming something the protocol depends on. The domain split and the registry stance below are settled and already reflected in [`VISION.md`](VISION.md) and [`DIRECTORY.md`](DIRECTORY.md); the rules marked *amended* in [`FPA.md`](https://github.com/frompt-org/protocol/blob/main/FPA.md) wait for the protocol repository.
 
 The design in one sentence: **the hub makes finding, inspecting and updating a frompt effortless, and leaves the decision to let one steer an agent exactly where FPA puts it — with the pilot, or with a policy the operator wrote.**
 
