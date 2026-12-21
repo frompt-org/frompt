@@ -371,7 +371,7 @@ all steer one, and none of them asked. The question this project answers is the 
 | Spelling | Is | Example |
 |---|---|---|
 | **foreign prompt** · **frompt** | the document, singular; *frompts* plural | "adopt a frompt", "the frompt declares its envelope" |
-| **frompt** | the project — the org is `frompt-org`, the site is [frompt.org](https://frompt.org) | "frompt is a protocol and a catalog" |
+| **frompt** | the project — the org is `frompt-org`, the site is [frompt.org](https://frompt.org), the hub is `frompt.dev` | "frompt is a protocol and a catalog" |
 | **FPA** | the protocol | "FPA §9 says refuse" |
 | **`fp-`** | the tools | `fp-lint`, `fp-verify` |
 
@@ -397,6 +397,7 @@ to the spec.
 |---|---|
 | What is this project trying to become, and where is it now? | [`VISION.md`](VISION.md) — here |
 | How will anyone find a catalog they do not already know? | [`DIRECTORY.md`](DIRECTORY.md) — here, specified and unbuilt |
+| Where will frompts be hosted, versioned and searched? | [`HUB.md`](HUB.md) — here, draft, unbuilt |
 | What must an agent do with a frompt? | [`FPA.md`](https://github.com/frompt-org/protocol/blob/main/FPA.md) — normative |
 | What must the software around the agent do? | [`CLIENT.md`](https://github.com/frompt-org/protocol/blob/main/CLIENT.md) — four levels |
 | What am I trusting, and what am I not? | [`SECURITY.md`](https://github.com/frompt-org/protocol/blob/main/SECURITY.md) |
@@ -437,8 +438,10 @@ is relevant. A local directive is standing and always on, and only the harness t
 obeys it. A frompt is neither: it arrives when the pilot names it, announces itself, holds for a
 declared span, and is gone — on whichever agent read it.
 
-**Not a registry.** No catalog is more official than another; there is nothing to be admitted
-to and no name to reserve. Anyone who can serve files can publish one.
+**The protocol needs no registry.** No catalog is more official than another, and nothing has
+to be admitted anywhere: anyone who can serve files can publish one. `frompt.dev` is planned as
+a registry on top — namespaces, versions, search — and every namespace it hosts is a plain
+catalog that works the same anywhere else ([`HUB.md`](HUB.md)).
 
 **Not a gatekeeper.** Nothing here approves a prompt. The `assay` on the catalog scans every
 document and publishes what it saw, as data keyed by digest — and nothing turns that into a

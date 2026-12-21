@@ -5,7 +5,8 @@ pilot who does not already know a publisher can find one. It is the layer that m
 *accessible from outside* true, and it is not built. This document fixes its rules before
 anyone builds it, because the one that matters most is easy to get wrong for convenience.
 
-The instance is `frompt.org`, registered 2026-09-10; `frompt.dev` redirects there. Nothing is built.
+The instance belongs at `frompt.org`, beside the standard. `frompt.dev` is the hub
+([`HUB.md`](HUB.md)): a hub hosts catalogs, a directory only lists them, hubs included. Nothing is built.
 
 ## 1. Three things called index
 
@@ -33,7 +34,7 @@ This repository used *index* for the third thing once. It does not any more.
 - **D4.** Listing is not admission and not endorsement; removal is not revocation. A catalog
   works exactly the same whether or not any directory lists it — that is what *a shape, not a
   privilege* means — and a directory operator who could switch a catalog off would be a
-  registry, which [`VISION.md`](VISION.md) says this is not.
+  registry. A hub is one, for the catalogs it hosts ([`HUB.md`](HUB.md)); a directory never is.
 - **D5.** **Discovery is not authorization.** A client **MUST NOT** adopt from a catalog because a
   directory listed it. Registration still happens per catalog, by the pilot, recorded (§AC2a).
   A directory answers *what exists*; it never answers *may I*.

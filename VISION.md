@@ -58,7 +58,7 @@ A **catalog** is a signed manifest plus the documents it lists, served as static
 ```
 
 That is the entire standard. It is a **shape, not a privilege** — no catalog is more official
-than another, and there is no registry to be admitted to. A company publishes `acme/prompts`
+than another, and the protocol has no registry anyone must be admitted to. A company publishes `acme/prompts`
 and serves it wherever it already serves static files; a person publishes from a repo.
 
 `base` is any transport that returns exact bytes — public HTTPS, a `gh:` reference to a private
@@ -110,19 +110,25 @@ publishes the example frompts as a signed catalog of its own. Retired 2026-10-06
 The managed instance is not ours to build. The first one is stage 1: agent-realm's own
 catalog, its conventions as frompts, under the constellation's key.
 
-### The pipeline — a registry without a server
+### The pipeline — and the registry it does not need
 
-What npm is to packages, this org is to foreign prompts, and it needs no server:
+Everything below works with no server at all:
 
 | Piece | Is | Name |
 |---|---|---|
 | the catalog people register | a repo with a signed manifest | `catalog` |
 | how catalogs are found | a signed `directory.json` | `directory` |
 | inspection and attestation | a workflow on `catalog` that runs a scanner and commits what it saw | **`assay`** |
-| the front | a static site rendering the three | `frompt.org` |
+| the front | a static site: the standard, the docs, a page per release | `frompt.org` |
 
 Submissions are pull requests. Nothing is admitted, ranked or approved. Anyone who can serve
 files can run the same pipeline, which is the claim.
+
+**A registry on top, not underneath.** What npm is to packages, `frompt.dev` is meant to be to
+frompts: namespaces, versions you can name (`:latest`, `:v1`), search, one CLI. It is a registry,
+honestly — it can decline an upload and stop serving one — and nothing in the protocol depends on
+it: every namespace it hosts is a plain catalog, mirrors keep the publishers' signatures, and a
+company runs the same thing for itself, free. Designed in [`HUB.md`](HUB.md); not built.
 
 **Assay, not customs.** An assay office measures purity and stamps the result; it never
 approves the gold. Customs admits or refuses, which is a gate, which this is not.
@@ -148,9 +154,14 @@ above it would pass a rewritten hostile document — `huawei-csl/KillSkillSpecto
 adversarial game that does exactly that. So the score is published and never acted on. That
 is AT2, demonstrated on the first afternoon.
 
-### frompt.org — a directory, not a bigger catalog
+### Two domains
 
-The intended front door is a **directory**: a list of catalogs across publishers, with each
+**`frompt.org`** is the standard's home: the spec, the docs, the directory, and a page for people
+about every hosted release. **`frompt.dev`** is the hub: every address an agent fetches —
+documents, manifests, search. The standard does not live on the domain of the one hub operator,
+and an agent never receives an HTML page where it expected a document's bytes.
+
+The front door for catalogs that live on no hub is a **directory**: a list of catalogs across publishers, with each
 catalog's manifest cached so a search can return an id, a version and a **digest** — the one
 part a document cannot contain about itself.
 
@@ -160,7 +171,8 @@ never ranks; listing admits nothing and removal revokes nothing; and **discovery
 authorization** — a client registers each catalog itself, by the pilot, recorded. A directory
 answers *what exists*, never *may I*.
 
-**Status: `frompt.org` and `frompt.dev` are registered; nothing is built.**
+**Status: both domains are registered. The directory and the hub are specified
+([`DIRECTORY.md`](DIRECTORY.md), [`HUB.md`](HUB.md)); neither is built.**
 
 ## 4. How this gets used
 
@@ -228,7 +240,7 @@ catalogs under two keys, and a realized authority (`assay`) attesting every docu
 3. **A second publisher.** The org went public on 2026-10-06. The next proof is somebody else's
    catalog, under somebody else's key, that a pilot registers beside this one.
 
-**Specified, unbuilt** — the directory ([`DIRECTORY.md`](DIRECTORY.md)) and a level-3 client that maps envelope tokens onto real permissions ([`CLIENT.md`](https://github.com/frompt-org/protocol/blob/main/CLIENT.md)). Both have rules now so that building them is not also designing them.
+**Specified, unbuilt** — the directory ([`DIRECTORY.md`](DIRECTORY.md)), the hub ([`HUB.md`](HUB.md), draft) and a level-3 client that maps envelope tokens onto real permissions ([`CLIENT.md`](https://github.com/frompt-org/protocol/blob/main/CLIENT.md)). Both have rules now so that building them is not also designing them.
 
 **Reserved, deliberately unbuilt** — the `run` kind of attestation and the authority *service* (the `static-scan` kind is realized by `assay`) ([`FPA.md` §15](https://github.com/frompt-org/protocol/blob/main/FPA.md)), role scoping in the
 manifest, and key rotation. Each has a seam so it can arrive without a protocol change; none has
