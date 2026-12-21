@@ -371,7 +371,7 @@ all steer one, and none of them asked. The question this project answers is the 
 | Spelling | Is | Example |
 |---|---|---|
 | **foreign prompt** · **frompt** | the document, singular; *frompts* plural | "adopt a frompt", "the frompt declares its envelope" |
-| **frompt** | the project — the org is `frompt-org`, the site is [frompt.org](https://frompt.org), the hub is `frompt.dev` | "frompt is a protocol and a catalog" |
+| **frompt** | the project — the org is `frompt-org`, the site is [frompt.org](https://frompt.org) (its source is [frompt-org/site](https://github.com/frompt-org/site)), the hub is `frompt.dev` | "frompt is a protocol and a catalog" |
 | **FPA** | the protocol | "FPA §9 says refuse" |
 | **`fp-`** | the tools | `fp-lint`, `fp-verify` |
 
